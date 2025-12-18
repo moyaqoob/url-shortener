@@ -1,0 +1,7 @@
+how to build a url shortener
+
+what is a url shortener
+when you dump a link, it shortens it and redirects to the  same link.
+
+
+the general idea of url
